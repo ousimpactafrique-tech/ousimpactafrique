@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Ous Impact Afrique — Écosystème digital dédié à la formation numérique, l'entrepreneuriat, l'intelligence artificielle et l'autonomisation de la jeunesse africaine." />
+  <meta name="keywords" content="formation digitale, Afrique, IA, entrepreneuriat, ebook, jeunesse africaine, revenus en ligne" />
+  <meta property="og:title" content="Ous Impact Afrique" />
+  <meta property="og:description" content="Formez-vous. Innovez. Impactez l'Afrique." />
+  <meta property="og:type" content="website" />
+  <title>Ous Impact Afrique</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css" />
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --green: #1D9E75;
+      --green-light: #E1F5EE;
+      --green-dark: #0F6E56;
+      --purple: #534AB7;
+      --purple-light: #EEEDFE;
+      --purple-dark: #3C3489;
+      --orange: #D85A30;
+      --orange-light: #FAECE7;
+      --orange-dark: #993C1D;
+      --amber-light: #FAEEDA;
+      --amber: #854F0B;
+      --pink: #D4537E;
+      --blue-light: #E6F1FB;
+      --blue: #185FA5;
+      --text: #1a1a1a;
+      --text-muted: #6b7280;
+      --bg: #ffffff;
+      --bg-alt: #f8f8f6;
+      --border: rgba(0,0,0,0.1);
+      --radius: 12px;
+      --radius-sm: 8px;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.6;
+    }
+
+    a { text-decoration: none; color: inherit; }
+
+    /* ── NAV ── */
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255,255,255,0.95);
+      backdrop-filter: blur(10px);
+      border-bottom: 0.5px solid var(--border);
+      padding: 0 2rem;
+    }
+    .nav-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 64px;
+    }
+    .nav-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 16px;
+      font-weight: 600;
+    }
+    .nav-logo {
+      width: 36px; height: 36px;
+      background: linear-gradient(135deg, var(--green), var(--purple));
+      border-radius: var(--radius-sm);
+      display: flex; align-items: center; justify-content: center;
+      color: white; font-size: 15px; font-weight: 700;
+    }
+    .nav-links {
+      display: flex;
+      gap: 28px;
+      list-style: none;
+    }
+    .nav-links a {
+      font-size: 14px;
+      color: var(--text-muted);
+      transition: color 0.2s;
+    }
+    .nav-links a:hover { color: var(--text); }
+    .nav-cta {
+      background: var(--purple);
+      color: #fff;
+      border: none;
+      padding: 9px 20px;
+      border-radius: var(--radius-sm);
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background 0.2s, transform 0.1s;
+      font-family: inherit;
+    }
+    .nav-cta:hover { background: var(--purple-dark); }
+    .nav-cta:active { transform: scale(0.98); }
+    .hamburger { display: none; background: none; border: none; cursor: pointer; font-size: 22px; color: var(--text); }
+
+    /* ── HERO ── */
+    .hero-section {
+      background: linear-gradient(135deg, var(--green) 0%, var(--purple) 55%, var(--orange) 100%);
+      padding: 5rem 2rem 4rem;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero-section::before {
+      content: '';
+      position: absolute; top: -60px; right: -60px;
+      width: 280px; height: 280px;
+      background: rgba(255,255,255,0.07);
+      border-radius: 50%;
+    }
+    .hero-section::after {
+      content: '';
+      position: absolute; bottom: -80px; left: -40px;
+      width: 320px; height: 320px;
+      background: rgba(255,255,255,0.05);
+      border-radius: 50%;
+    }
+    .hero-inner { max-width: 700px; margin: 0 auto; position: relative; z-index: 1; }
+    .hero-badge {
+      display: inline-block;
+      background: rgba(255,255,255,0.2);
+      color: #fff;
+      font-size: 13px;
+      padding: 5px 16px;
+      border-radius: 20px;
+      margin-bottom: 1.25rem;
+    }
+    .hero-inner h1 {
+      font-size: clamp(28px, 5vw, 46px);
+      font-weight: 700;
+      color: #fff;
+      line-height: 1.2;
+      margin-bottom: 1rem;
+    }
+    .hero-sub {
+      font-size: 16px;
+      color: rgba(255,255,255,0.88);
+      margin-bottom: 2rem;
+      line-height: 1.7;
+    }
+    .hero-btns {
+      display: flex;
+      gap: 12px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .btn-white {
+      background: #fff;
+      color: var(--purple);
+      border: none;
+      padding: 12px 28px;
+      border-radius: var(--radius-sm);
+      font-size: 15px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: transform 0.15s, box-shadow 0.15s;
+      font-family: inherit;
+    }
+    .btn-white:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0,0,0,0.15); }
+    .btn-ghost {
+      background: transparent;
+      color: #fff;
+      border: 1.5px solid rgba(255,255,255,0.6);
+      padding: 12px 28px;
+      border-radius: var(--radius-sm);
+      font-size: 15px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background 0.2s;
+      font-family: inherit;
+    }
+    .btn-ghost:hover { background: rgba(255,255,255,0.1); }
+
+    /* ── CONTAINER ── */
+    .container { max-width: 1100px; margin: 0 auto; padding: 0 2rem; }
+    section { padding: 4rem 0; }
+    .section-header { margin-bottom: 2rem; }
+    .section-header h2 { font-size: 24px; font-weight: 600; margin-bottom: 6px; }
+    .section-header p { font-size: 14px; color: var(--text-muted); }
+
+    /* ── STATS ── */
+    .stats-section { background: var(--bg-alt); padding: 3rem 0; }
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+    .stat-card {
+      background: var(--bg);
+      border-radius: var(--radius);
+      padding: 1.5rem 1rem;
+      text-align: center;
+      border: 0.5px solid var(--border);
+    }
+    .stat-num {
+      font-size: 28px;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+    .stat-label { font-size: 13px; color: var(--text-muted); }
+
+    /* ── SERVICES ── */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 16px;
+    }
+    .service-card {
+      background: var(--bg);
+      border: 0.5px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.25rem;
+      transition: border-color 0.2s, transform 0.15s;
+    }
+    .service-card:hover { border-color: rgba(0,0,0,0.2); transform: translateY(-2px); }
+    .service-icon {
+      width: 44px; height: 44px;
+      border-radius: var(--radius-sm);
+      display: flex; align-items: center; justify-content: center;
+      margin-bottom: 12px;
+      font-size: 20px;
+    }
+    .service-card h3 { font-size: 14px; font-weight: 600; margin-bottom: 6px; line-height: 1.3; }
+    .service-card p { font-size: 12px; color: var(--text-muted); line-height: 1.5; }
+
+    /* ── PRODUCTS ── */
+    .products-section { background: var(--bg-alt); }
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+    }
+    .product-card {
+      background: var(--bg);
+      border: 0.5px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      transition: transform 0.15s, box-shadow 0.15s;
+    }
+    .product-card:hover { transform: translateY(-3px); box-shadow: 0 12px 32px rgba(0,0,0,0.08); }
+    .product-thumb {
+      height: 110px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 42px;
+    }
+    .product-body { padding: 1rem 1.25rem; }
+    .product-tag {
+      font-size: 11px;
+      padding: 3px 10px;
+      border-radius: 12px;
+      display: inline-block;
+      margin-bottom: 8px;
+      font-weight: 600;
+    }
+    .product-body h3 { font-size: 14px; font-weight: 600; margin-bottom: 6px; }
+    .product-body p { font-size: 13px; color: var(--text-muted); line-height: 1.5; margin-bottom: 10px; }
+    .product-price { font-size: 16px; font-weight: 700; color: var(--green); }
+    .btn-buy {
+      display: block;
+      margin-top: 12px;
+      background: var(--green);
+      color: #fff;
+      border: none;
+      padding: 9px;
+      border-radius: var(--radius-sm);
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+      width: 100%;
+      text-align: center;
+      font-family: inherit;
+      transition: background 0.2s;
+    }
+    .btn-buy:hover { background: var(--green-dark); }
+
+    /* ── EBOOKS ── */
+    .ebooks-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+    }
+    .ebook-card {
+      background: var(--bg);
+      border: 0.5px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.25rem;
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+      transition: transform 0.15s, box-shadow 0.15s;
+    }
+    .ebook-card:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0,0,0,0.07); }
+    .ebook-cover {
+      width: 64px; min-width: 64px; height: 84px;
+      border-radius: 8px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 32px;
+    }
+    .ebook-info h3 { font-size: 14px; font-weight: 600; margin-bottom: 6px; line-height: 1.3; }
+    .ebook-info p { font-size: 12px; color: var(--text-muted); line-height: 1.5; margin-bottom: 8px; }
+    .ebook-meta { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 4px; }
+    .ebook-price { font-size: 15px; font-weight: 700; color: var(--purple); }
+    .ebook-pages { font-size: 11px; color: var(--text-muted); }
+    .btn-ebook {
+      display: block;
+      margin-top: 10px;
+      background: var(--purple-light);
+      color: var(--purple);
+      border: none;
+      padding: 8px;
+      border-radius: var(--radius-sm);
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      width: 100%;
+      text-align: center;
+      font-family: inherit;
+      transition: background 0.2s;
+    }
+    .btn-ebook:hover { background: #d8d5f5; }
+
+    /* ── CTA ── */
+    .cta-section {
+      background: var(--purple);
+      padding: 4rem 2rem;
+      text-align: center;
+    }
+    .cta-section h2 { color: #fff; font-size: 28px; font-weight: 700; margin-bottom: 0.75rem; }
+    .cta-section p { color: rgba(255,255,255,0.82); font-size: 15px; margin-bottom: 2rem; max-width: 500px; margin-left: auto; margin-right: auto; }
+
+    /* ── FOOTER ── */
+    footer {
+      background: #111;
+      color: rgba(255,255,255,0.7);
+      padding: 3rem 2rem 2rem;
+    }
+    .footer-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    .footer-top {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      gap: 2rem;
+      padding-bottom: 2rem;
+      border-bottom: 0.5px solid rgba(255,255,255,0.1);
+      margin-bottom: 1.5rem;
+    }
+    .footer-brand-col .brand { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; }
+    .footer-logo {
+      width: 34px; height: 34px;
+      background: linear-gradient(135deg, var(--green), var(--purple));
+      border-radius: var(--radius-sm);
+      display: flex; align-items: center; justify-content: center;
+      color: white; font-size: 14px; font-weight: 700;
+    }
+    .footer-brand-col .brand span { color: #fff; font-size: 15px; font-weight: 600; }
+    .footer-brand-col p { font-size: 13px; line-height: 1.7; }
+    .footer-col h4 { color: #fff; font-size: 14px; font-weight: 600; margin-bottom: 12px; }
+    .footer-col ul { list-style: none; }
+    .footer-col ul li { margin-bottom: 8px; }
+    .footer-col ul li a { font-size: 13px; color: rgba(255,255,255,0.6); transition: color 0.2s; }
+    .footer-col ul li a:hover { color: #fff; }
+    .footer-bottom { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; }
+    .footer-bottom p { font-size: 12px; }
+    .social-links { display: flex; gap: 12px; }
+    .social-links a {
+      width: 32px; height: 32px;
+      border: 0.5px solid rgba(255,255,255,0.2);
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      color: rgba(255,255,255,0.6);
+      font-size: 15px;
+      transition: background 0.2s, color 0.2s;
+    }
+    .social-links a:hover { background: rgba(255,255,255,0.1); color: #fff; }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 768px) {
+      .nav-links { display: none; }
+      .hamburger { display: block; }
+      .nav-links.open {
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        top: 64px; left: 0; right: 0;
+        background: rgba(255,255,255,0.98);
+        padding: 1rem 2rem;
+        border-bottom: 0.5px solid var(--border);
+        gap: 16px;
+      }
+      .stats-grid { grid-template-columns: repeat(2, 1fr); }
+      .footer-top { grid-template-columns: 1fr; gap: 1.5rem; }
+      .footer-bottom { flex-direction: column; text-align: center; }
+    }
+    @media (max-width: 480px) {
+      .stats-grid { grid-template-columns: repeat(2, 1fr); }
+      .hero-inner h1 { font-size: 26px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav>
+    <div class="nav-inner">
+      <div class="nav-brand">
+        <div class="nav-logo">OI</div>
+        Ous Impact Afrique
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#produits">Produits</a></li>
+        <li><a href="#ebooks">Ebooks</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="nav-cta" onclick="document.getElementById('ebooks').scrollIntoView({behavior:'smooth'})">Commencer</button>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <i class="ti ti-menu-2"></i>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero-section">
+    <div class="hero-inner">
+      <div class="hero-badge">🌍 Écosystème digital africain</div>
+      <h1>Formez-vous. Innovez.<br>Impactez l'Afrique.</h1>
+      <p class="hero-sub">Accédez aux meilleures formations en IA, entrepreneuriat digital et création de contenu pour propulser votre avenir et celui de l'Afrique.</p>
+      <div class="hero-btns">
+        <button class="btn-white" onclick="document.getElementById('produits').scrollIntoView({behavior:'smooth'})">
+          Découvrir les formations
+        </button>
+        <button class="btn-ghost" onclick="document.getElementById('services').scrollIntoView({behavior:'smooth'})">
+          En savoir plus
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats-section">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-num" style="color:var(--green)">2 500+</div>
+          <div class="stat-label">Apprenants formés</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num" style="color:var(--purple)">45+</div>
+          <div class="stat-label">Formations disponibles</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num" style="color:var(--orange)">15+</div>
+          <div class="stat-label">Pays africains</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num" style="color:var(--pink)">98%</div>
+          <div class="stat-label">Taux de satisfaction</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="container">
+      <div class="section-header">
+        <h2>Nos domaines d'expertise</h2>
+        <p>6 piliers pour transformer votre avenir digital</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon" style="background:var(--green-light)">
+            <i class="ti ti-school" style="color:var(--green-dark)" aria-hidden="true"></i>
+          </div>
+          <h3>Formation numérique</h3>
+          <p>Compétences digitales adaptées à l'Afrique moderne et ses défis.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon" style="background:var(--purple-light)">
+            <i class="ti ti-rocket" style="color:var(--purple)" aria-hidden="true"></i>
+          </div>
+          <h3>Entrepreneuriat</h3>
+          <p>Lancez et développez votre activité en ligne, pas à pas.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon" style="background:var(--blue-light)">
+            <i class="ti ti-cpu" style="color:var(--blue)" aria-hidden="true"></i>
+          </div>
+          <h3>Intelligence artificielle</h3>
+          <p>Maîtrisez les meilleurs outils IA pour gagner en productivité.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon" style="background:var(--orange-light)">
+            <i class="ti ti-video" style="color:var(--orange-dark)" aria-hidden="true"></i>
+          </div>
+          <h3>Création de contenu</h3>
+          <p>Produisez des contenus à fort impact et haute valeur ajoutée.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon" style="background:var(--amber-light)">
+            <i class="ti ti-cash" style="color:var(--amber)" aria-hidden="true"></i>
+          </div>
+          <h3>Autonomie économique</h3>
+          <p>Générez des revenus en ligne durables et diversifiés.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon" style="background:#FBEAF0">
+            <i class="ti ti-world" style="color:#993556" aria-hidden="true"></i>
+          </div>
+          <h3>Afrique connectée</h3>
+          <p>Promouvoir une Afrique innovante, productive et connectée.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUITS -->
+  <section id="produits" class="products-section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Produits numériques</h2>
+        <p>Des ressources conçues pour votre succès</p>
+      </div>
+      <div class="products-grid">
+        <div class="product-card">
+          <div class="product-thumb" style="background:var(--green-light)">📚</div>
+          <div class="product-body">
+            <span class="product-tag" style="background:var(--green-light);color:var(--green-dark)">Formation</span>
+            <h3>Pack IA & ChatGPT</h3>
+            <p>Maîtrisez l'intelligence artificielle pour booster votre productivité au quotidien.</p>
+            <div class="product-price">5 000 FCFA</div>
+            <button class="btn-buy">Acheter maintenant</button>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-thumb" style="background:var(--purple-light)">🚀</div>
+          <div class="product-body">
+            <span class="product-tag" style="background:var(--purple-light);color:var(--purple)">Entrepreneuriat</span>
+            <h3>Guide Business en ligne</h3>
+            <p>De zéro à votre premier revenu digital, une méthode simple et éprouvée.</p>
+            <div class="product-price">3 500 FCFA</div>
+            <button class="btn-buy">Acheter maintenant</button>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-thumb" style="background:var(--orange-light)">🎬</div>
+          <div class="product-body">
+            <span class="product-tag" style="background:var(--orange-light);color:var(--orange-dark)">Contenu</span>
+            <h3>Formation Création vidéo</h3>
+            <p>Créez des contenus viraux et impactants pour les réseaux sociaux africains.</p>
+            <div class="product-price">4 000 FCFA</div>
+            <button class="btn-buy">Acheter maintenant</button>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-thumb" style="background:var(--amber-light)">💡</div>
+          <div class="product-body">
+            <span class="product-tag" style="background:var(--amber-light);color:var(--amber)">Premium</span>
+            <h3>Mentorat individuel</h3>
+            <p>Un accompagnement personnalisé 1-on-1 pour atteindre vos objectifs plus vite.</p>
+            <div class="product-price">25 000 FCFA</div>
+            <button class="btn-buy">Réserver une session</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EBOOKS -->
+  <section id="ebooks">
+    <div class="container">
+      <div class="section-header">
+        <h2>📖 Ebooks</h2>
+        <p>Lisez, apprenez et progressez à votre rythme</p>
+      </div>
+      <div class="ebooks-grid">
+        <div class="ebook-card">
+          <div class="ebook-cover" style="background:var(--green-light)">📗</div>
+          <div class="ebook-info">
+            <h3>L'IA au service de l'Afrique</h3>
+            <p>Comment l'intelligence artificielle transforme le continent africain.</p>
+            <div class="ebook-meta">
+              <span class="ebook-price">2 000 FCFA</span>
+              <span class="ebook-pages">120 pages · PDF</span>
+            </div>
+            <button class="btn-ebook">Télécharger</button>
+          </div>
+        </div>
+        <div class="ebook-card">
+          <div class="ebook-cover" style="background:var(--purple-light)">📘</div>
+          <div class="ebook-info">
+            <h3>Gagner de l'argent en ligne</h3>
+            <p>10 méthodes éprouvées et adaptées au contexte africain.</p>
+            <div class="ebook-meta">
+              <span class="ebook-price">1 500 FCFA</span>
+              <span class="ebook-pages">85 pages · PDF</span>
+            </div>
+            <button class="btn-ebook">Télécharger</button>
+          </div>
+        </div>
+        <div class="ebook-card">
+          <div class="ebook-cover" style="background:var(--orange-light)">📙</div>
+          <div class="ebook-info">
+            <h3>Le guide du créateur de contenu</h3>
+            <p>Stratégies pour percer sur les réseaux sociaux africains.</p>
+            <div class="ebook-meta">
+              <span class="ebook-price">2 500 FCFA</span>
+              <span class="ebook-pages">100 pages · PDF</span>
+            </div>
+            <button class="btn-ebook">Télécharger</button>
+          </div>
+        </div>
+        <div class="ebook-card">
+          <div class="ebook-cover" style="background:var(--amber-light)">📒</div>
+          <div class="ebook-info">
+            <h3>Freelance & Business digital</h3>
+            <p>Trouvez vos premiers clients et développez votre activité.</p>
+            <div class="ebook-meta">
+              <span class="ebook-price">1 800 FCFA</span>
+              <span class="ebook-pages">95 pages · PDF</span>
+            </div>
+            <button class="btn-ebook">Télécharger</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section" id="contact">
+    <h2>Rejoignez l'Afrique digitale de demain</h2>
+    <p>Accédez à toutes nos formations, produits et ebooks. Commencez votre transformation numérique dès aujourd'hui.</p>
+    <button class="btn-white" onclick="window.location.href='mailto:contact@ousimpactafrique.com'">
+      Nous contacter
+    </button>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand-col">
+          <div class="brand">
+            <div class="footer-logo">OI</div>
+            <span>Ous Impact Afrique</span>
+          </div>
+          <p>Un écosystème digital dédié à la formation, l'entrepreneuriat et l'autonomisation économique de la jeunesse africaine.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#produits">Produits</a></li>
+            <li><a href="#ebooks">Ebooks</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Légal</h4>
+          <ul>
+            <li><a href="#">Mentions légales</a></li>
+            <li><a href="#">Politique de confidentialité</a></li>
+            <li><a href="#">Conditions générales</a></li>
+            <li><a href="#">Remboursement</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Ous Impact Afrique. Tous droits réservés. Fait avec ❤️ pour la jeunesse africaine.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook"><i class="ti ti-brand-facebook"></i></a>
+          <a href="#" aria-label="Instagram"><i class="ti ti-brand-instagram"></i></a>
+          <a href="#" aria-label="WhatsApp"><i class="ti ti-brand-whatsapp"></i></a>
+          <a href="#" aria-label="YouTube"><i class="ti ti-brand-youtube"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.getElementById('navLinks');
+    hamburger.addEventListener('click', () => {
+      navLinks.classList.toggle('open');
+    });
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => navLinks.classList.remove('open'));
+    });
+  </script>
+
+</body>
+</html>
